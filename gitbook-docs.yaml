@@ -3,8 +3,9 @@ site:
   title: Transferkingdom Docs
   structure:
     - type: space
-      key: docs
-      title: TKPOD Support
-      path: /
+      key: space-1
+      title: TKPOD SUPPORT
+      path: untitled
+      default: true
       content:
-        directory: ./
+        directory: ./untitled
