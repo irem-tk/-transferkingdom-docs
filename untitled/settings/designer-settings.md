@@ -12,7 +12,7 @@ Control the AI-powered image tools available in the designer.
 * **Suggest upscale** — suggests an AI upscale to reach print quality after a low-resolution upload.
 * **Auto-open the Image Editor** — opens the editor right away, with background removal pre-selected, when a fully opaque image is uploaded.
 
-<figure><img src="../.gitbook/assets/designer-settings-01-ai-tools.png" alt="The AI Image Tools section"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-settings-01-ai-tools.png" alt="The AI Image Tools section"><figcaption>The AI Image Tools section</figcaption></figure>
 
 {% hint style="info" %}
 When you change a setting, a **Save** bar appears at the top of the admin. Don't forget to save.
@@ -39,4 +39,4 @@ Customize the order confirmation shown in the storefront designer for gang sheet
   * For each question, set it **Required**, toggle it **Active**, and enable **"Add answer to order line item"** so the answer appears on the Shopify order.
   * Enter a short **Line item label** (shown as the property name on the order — keep it under about 30 characters).
 
-<figure><img src="../.gitbook/assets/designer-settings-02-custom-questions.png" alt="Designer Checkout custom questions"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-settings-02-custom-questions.png" alt="Designer Checkout custom questions"><figcaption>Designer Checkout custom questions</figcaption></figure>

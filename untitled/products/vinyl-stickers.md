@@ -21,7 +21,7 @@ Set up a Custom Vinyl Sticker product where customers order by choosing from **p
    * **Theme controls to hide** — advanced: CSS selectors for theme elements to hide (one per line).
 4. Click **Save**.
 
-<figure><img src="../.gitbook/assets/vinyl-01-product-options.png" alt="The Product options block settings in the theme editor"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vinyl-01-product-options.png" alt="The Product options block settings in the theme editor"><figcaption>The Product options block settings in the theme editor</figcaption></figure>
 
 {% hint style="info" %}
 If another user recently changed the theme, an **Override recent theme customizations** prompt may appear. Click **Override and save changes** to keep your edits.
@@ -35,7 +35,7 @@ If another user recently changed the theme, an **Override recent theme customiza
    * Each size's **Cost** is fixed; you set **Your selling price**, and **Profit** shows the difference.
 4. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/vinyl-02-pricing.png" alt="Pricing the preset sticker sizes"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vinyl-02-pricing.png" alt="Pricing the preset sticker sizes"><figcaption>Pricing the preset sticker sizes</figcaption></figure>
 
 ## 4. Assign the template to the product
 

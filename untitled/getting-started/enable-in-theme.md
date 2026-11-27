@@ -14,7 +14,7 @@ This page covers the cart embed. Adding the **Designer Button** to a product pag
 4. Click **Save** in the top-right.
 5. When you see the **"Changes saved"** notification, the embed is active.
 
-<figure><img src="../.gitbook/assets/theme-01-app-embeds.png" alt="The App embeds panel with TK Cart Design Links enabled"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/theme-01-app-embeds.png" alt="The App embeds panel with TK Cart Design Links enabled"><figcaption>The App embeds panel with TK Cart Design Links enabled</figcaption></figure>
 
 ## What this embed does
 

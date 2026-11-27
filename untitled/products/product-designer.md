@@ -32,20 +32,20 @@ Unlike a one-time switch, each **Custom product** needs a dedicated product temp
 
 1. In the theme editor, **create a product template** (for example, `custom-dtf`), based on **Default product**.
 
-<figure><img src="../.gitbook/assets/designer-01-create-template.png" alt="Creating a new product template in the theme editor"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-01-create-template.png" alt="Creating a new product template in the theme editor"><figcaption>Creating a new product template in the theme editor</figcaption></figure>
 
 2. Add the **TK Designer Button** block (under **Apps**) to the product information section.
 
-<figure><img src="../.gitbook/assets/designer-02-add-button.png" alt="Adding the TK Designer Button block from the Apps section"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-02-add-button.png" alt="Adding the TK Designer Button block from the Apps section"><figcaption>Adding the TK Designer Button block from the Apps section</figcaption></figure>
 
 3. **Hide the theme's native Buy buttons** block on this template — customers must design first.
 
-<figure><img src="../.gitbook/assets/designer-03-hide-buybuttons.png" alt="The Buy buttons block hidden in the template"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-03-hide-buybuttons.png" alt="The Buy buttons block hidden in the template"><figcaption>The Buy buttons block hidden in the template</figcaption></figure>
 
 4. Optionally set the button label, style, and colors. **Save**.
 5. In **Shopify Admin → the product → Theme template**, assign the template you created and **Save**.
 
-<figure><img src="../.gitbook/assets/designer-04-assign-template.png" alt="Assigning the custom template to the product in Shopify Admin"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/designer-04-assign-template.png" alt="Assigning the custom template to the product in Shopify Admin"><figcaption>Assigning the custom template to the product in Shopify Admin</figcaption></figure>
 
 {% hint style="warning" %}
 If you remove the TK Designer Button block, or don't assign the template to the product, customers won't be able to customize it. If the button is missing, see [Troubleshooting](../reference/troubleshooting.md).

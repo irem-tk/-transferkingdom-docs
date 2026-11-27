@@ -25,7 +25,7 @@ Set up a DTF transfer product where the customer uploads their own image and cho
    * Optionally add a **bulk discount** — the discount changes what the customer pays, not your cost.
 4. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/dtf-01-pricing.png" alt="Pricing a Custom DTF transfer per square inch"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dtf-01-pricing.png" alt="Pricing a Custom DTF transfer per square inch"><figcaption>Pricing a Custom DTF transfer per square inch</figcaption></figure>
 
 ## 4. Assign the template to the product
 
@@ -33,7 +33,7 @@ Set up a DTF transfer product where the customer uploads their own image and cho
 2. In the **Theme template** section, choose the **`custom-dtf`** template.
 3. Click **Save**. Once you see **"Changes saved"**, the Designer button appears on the product page.
 
-<figure><img src="../.gitbook/assets/dtf-02-assign-template.png" alt="Assigning the custom-dtf template to the product"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/dtf-02-assign-template.png" alt="Assigning the custom-dtf template to the product"><figcaption>Assigning the custom-dtf template to the product</figcaption></figure>
 
 {% hint style="success" %}
 The customer taps the button, uploads their image, chooses a size, and places an order.

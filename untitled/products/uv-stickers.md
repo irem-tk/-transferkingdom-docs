@@ -25,7 +25,7 @@ Set up a UV sticker product where the customer uploads their own image and choos
    * **Cost** is what you pay us; you enter the **Retail price**.
 4. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/uv-01-pricing.png" alt="Pricing a UV sticker per square inch"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/uv-01-pricing.png" alt="Pricing a UV sticker per square inch"><figcaption>Pricing a UV sticker per square inch</figcaption></figure>
 
 ## 4. Assign the template to the product
 

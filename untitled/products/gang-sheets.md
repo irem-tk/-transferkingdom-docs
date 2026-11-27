@@ -25,7 +25,7 @@ Set up a gang sheet product where customers place multiple designs on a single s
    * Optionally add a **bulk discount**.
 4. Click **Publish**.
 
-<figure><img src="../.gitbook/assets/gang-01-pricing.png" alt="Pricing a gang sheet per inch of height"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/gang-01-pricing.png" alt="Pricing a gang sheet per inch of height"><figcaption>Pricing a gang sheet per inch of height</figcaption></figure>
 
 ## 4. Assign the template to the product
 
@@ -37,4 +37,4 @@ Set up a gang sheet product where customers place multiple designs on a single s
 
 The product page shows the starting price, the maximum size, and highlights like easy design, no minimums, premium quality, and fast turnaround. The customer taps **Create Gang Sheet**, arranges multiple designs on one sheet, and orders it at any height they need.
 
-<figure><img src="../.gitbook/assets/gang-02-storefront.png" alt="The gang sheet product on the storefront"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/gang-02-storefront.png" alt="The gang sheet product on the storefront"><figcaption>The gang sheet product on the storefront</figcaption></figure>
