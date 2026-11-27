@@ -14,6 +14,8 @@ Before you create products, it helps to understand the two models Transfer Kingd
 
 When you click **Add product** in **My Products**, you choose one of these two cards.
 
+<figure><img src="../.gitbook/assets/types-01-add-product-chooser.png" alt="Choosing between POD Products and Custom Product Designer"><figcaption></figcaption></figure>
+
 ## How customer-designed products work
 
 Custom products use one of two theme blocks, depending on the product:

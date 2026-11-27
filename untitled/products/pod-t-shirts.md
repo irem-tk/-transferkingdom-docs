@@ -12,9 +12,13 @@ This is the **POD Products** model. No theme template is needed — the product 
 2. Choose **Create product with your design** (POD Products).
 3. Pick the model you want to sell and click **Create Design & Product**.
 
+<figure><img src="../.gitbook/assets/pod-01-select-template.png" alt="Selecting a POD product template"><figcaption></figcaption></figure>
+
 ## 2. Design in the editor
 
 The design editor opens.
+
+<figure><img src="../.gitbook/assets/pod-02-editor.png" alt="The design editor with artwork placed on the shirt"><figcaption></figcaption></figure>
 
 1. Pick a ready-made design from the **Gallery**, or **Upload** your own image.
 2. If you upload an image with a solid background, the **Clean Up Backgrounds** dialog suggests removing it. Preview it on different shirt colors, then click **Remove background** — or **Skip**.
@@ -29,6 +33,8 @@ The design editor opens.
 3. Select the **color variants** you want to sell (you can leave all variants selected).
 4. Click **Create Product**.
 
+<figure><img src="../.gitbook/assets/pod-03-create-product.png" alt="The Create Product from Design panel with the variant grid"><figcaption></figcaption></figure>
+
 ## 4. Preview and publish
 
 The product is added to **My Products** as a draft, and preview images for each variant generate in the background.
@@ -36,6 +42,8 @@ The product is added to **My Products** as a draft, and preview images for each 
 * View the **Composite**, **Front**, and **Back** previews.
 * **Publish to Shopify** stays disabled until every variant preview is ready. Once ready, click it to publish.
 * Use **Edit Design** to return to the editor and change the design.
+
+<figure><img src="../.gitbook/assets/pod-04-publish.png" alt="The product page with Publish to Shopify"><figcaption></figcaption></figure>
 
 {% hint style="success" %}
 On the storefront, the customer only picks a size and color — the design is fixed as you set it.

@@ -26,6 +26,8 @@ Set up an apparel product where your customer creates their own design on the st
    * Larger sizes may have a different cost — adjust accordingly.
 5. Click **Publish**.
 
+<figure><img src="../.gitbook/assets/apparel-01-select-variants.png" alt="Selecting variants and setting prices for custom apparel"><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 Price changes stay locked until Shopify finishes publishing, so the store and Transfer Kingdom keep the same prices.
 {% endhint %}
@@ -35,5 +37,7 @@ Price changes stay locked until Shopify finishes publishing, so the store and Tr
 1. In **Shopify Admin**, open the product page.
 2. In the **Theme template** section (bottom right), choose the **`custom-apparel`** template.
 3. Click **Save**.
+
+<figure><img src="../.gitbook/assets/apparel-02-assign-template.png" alt="Assigning the custom-apparel template to the product"><figcaption></figcaption></figure>
 
 The **TK Designer Button** now appears on the product page. The customer taps **Design**, chooses a size and color, uploads their own design, and places an order.

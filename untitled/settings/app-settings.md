@@ -10,9 +10,13 @@ The General tab shows your store's core information and connection status.
 * **Organization** — your plan, product count, and order count.
 * **Shipping Label Sender** — the name printed as the sender ("from") on shipping labels for orders we fulfill. Leave it empty to use the fulfillment provider's name.
 
+<figure><img src="../.gitbook/assets/settings-01-general.png" alt="The General settings tab"><figcaption></figcaption></figure>
+
 ## Theme Setup
 
 This is where you connect the app to your store theme.
+
+<figure><img src="../.gitbook/assets/settings-02-theme-setup.png" alt="The Theme Setup tab"><figcaption></figcaption></figure>
 
 ### Designer Button (product pages)
 
@@ -60,6 +64,8 @@ Customize the look of the storefront designer to match your brand. These setting
 * **Accent color** — leave blank to inherit your theme color.
 * **Button text color** — leave blank for white.
 * **Logo variant** — Auto (pick by background), Dark logo, or Light logo.
+
+<figure><img src="../.gitbook/assets/settings-03-branding.png" alt="The Branding tab"><figcaption></figcaption></figure>
 
 ## Tax
 

@@ -19,6 +19,8 @@ The Wallet is your prepaid balance. Wholesale charges are settled from it shortl
 * **Held** — reserved for in-flight orders.
 * **Total** — your overall balance. The status should be **active**.
 
+<figure><img src="../.gitbook/assets/billing-01-wallet.png" alt="The Wallet tab showing the balance and top-up"><figcaption></figcaption></figure>
+
 ### Top up & payment methods
 
 1. Enter an amount and click **Top up**. Stripe's secure screen opens; your balance updates automatically once payment completes.
@@ -48,6 +50,8 @@ A summary of your wholesale charges. What you pay is the wholesale production an
 
 * **Summary** — outstanding balance, month-to-date total, and billing period.
 * **Invoiceable orders** — filter by **Outstanding**, **Settled**, or **All orders**; see production, shipping, and total for each order.
+
+<figure><img src="../.gitbook/assets/billing-02-payments.png" alt="The Payments tab"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 If the wallet is short at settlement, your saved card automatically covers the difference (a hybrid charge). Keeping a card on file prevents orders from going on hold.

@@ -24,6 +24,8 @@ Two groups, each with its own rules:
 
 Each group shows how many products use that default.
 
+<figure><img src="../.gitbook/assets/fulfillment-01-defaults.png" alt="The Defaults section: Custom products vs My products"><figcaption></figcaption></figure>
+
 ## Per-product overrides
 
 In the **Products** section below, you can filter by **All**, **Custom products**, and **My products**, search by title, or list by provider. For any product, you can override the default:
@@ -31,6 +33,8 @@ In the **Products** section below, you can filter by **All**, **Custom products*
 * **Fulfillment provider** menu: **Default** (uses the group default), **Transfer Kingdom** (we produce it), or **Self-fulfill** (you fulfill it).
   * Self-fulfill is only available for **Custom products**; **My products** are always produced by Transfer Kingdom.
 * **Method** menu: **Default**, **Auto**, or **Manual**.
+
+<figure><img src="../.gitbook/assets/fulfillment-02-provider-dropdown.png" alt="A product's Fulfillment provider dropdown"><figcaption></figcaption></figure>
 
 ## How this ties to cost
 

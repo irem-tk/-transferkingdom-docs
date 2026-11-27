@@ -14,6 +14,8 @@ This page covers the cart embed. Adding the **Designer Button** to a product pag
 4. Click **Save** in the top-right.
 5. When you see the **"Changes saved"** notification, the embed is active.
 
+<figure><img src="../.gitbook/assets/theme-01-app-embeds.png" alt="The App embeds panel with TK Cart Design Links enabled"><figcaption></figcaption></figure>
+
 ## What this embed does
 
 Every cart line created with the designer gets **"View Preview"** and **"Edit Design"** links, and the product image is replaced with the customer's actual design preview once it has rendered. It works on the cart page **and** in ajax cart drawers — one toggle, no template editing.

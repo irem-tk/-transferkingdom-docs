@@ -21,6 +21,8 @@ Set up a Custom Vinyl Sticker product where customers order by choosing from **p
    * **Theme controls to hide** — advanced: CSS selectors for theme elements to hide (one per line).
 4. Click **Save**.
 
+<figure><img src="../.gitbook/assets/vinyl-01-product-options.png" alt="The Product options block settings in the theme editor"><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 If another user recently changed the theme, an **Override recent theme customizations** prompt may appear. Click **Override and save changes** to keep your edits.
 {% endhint %}
@@ -32,6 +34,8 @@ If another user recently changed the theme, an **Override recent theme customiza
 3. Price each sticker size — for example **Small 2"**, **Medium 3"**, **Large 4"**, **XLarge 5"**, and a **Custom Size**.
    * Each size's **Cost** is fixed; you set **Your selling price**, and **Profit** shows the difference.
 4. Click **Publish**.
+
+<figure><img src="../.gitbook/assets/vinyl-02-pricing.png" alt="Pricing the preset sticker sizes"><figcaption></figcaption></figure>
 
 ## 4. Assign the template to the product
 
