@@ -7,7 +7,7 @@ Install Transfer Kingdom POD from the Shopify App Store and connect it to your s
 1. Open the **Shopify App Store** and type **"Transfer Kingdom POD"** in the search bar.
 2. In the search results, find the **Transfer Kingdom POD** app (look for the crown logo) and click it.
 
-<figure><img src="../.gitbook/assets/install-01-app-store-search.png" alt="Transfer Kingdom POD in the Shopify App Store search results"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/install-01-app-store-search.webp" alt="Transfer Kingdom POD in the Shopify App Store search results"><figcaption></figcaption></figure>
 
 3. On the app listing page, review what the app does, then click **Install**.
 4. Shopify shows which data the app will access — **customer data**, **store owner data**, and **store data** such as products and orders. These permissions are required so the app can fulfill your orders. Click **Install** again to confirm.
