@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Transferkingdom Docs
+  title: Transferkingdom POD
   structure:
     - type: space
       key: space-1
